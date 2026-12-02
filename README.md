@@ -1,5 +1,4 @@
 # Retail-Sales-Customer-Analysis-SQL
-# Retail Sales & Customer Analysis Using MySQL
 
 ## Project Overview
 
